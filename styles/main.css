@@ -1,0 +1,43 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    background-color: #774E24;
+}
+
+header{
+    background-color: #DCAB6B;
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    text-align: center;
+}
+
+#navigation{
+    padding-left: 0;
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+}
+
+
+.navigation-options{
+
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-containers{
+
+}
+
+#go-to-top-button{
+    width: 10%;
+    align-items: left;
+}
