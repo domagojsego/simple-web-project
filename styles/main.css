@@ -3,41 +3,69 @@
 }
 
 body{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
     background-color: #774E24;
 }
 
 header{
-    background-color: #DCAB6B;
     display: flex;
     flex-direction: column;
+    background-color: #DCAB6B;
+    border-radius: 10px;
+    width: 80%;
 }
 
 h1{
     text-align: center;
 }
 
+a{
+    text-decoration: none;
+    color: white;
+}
+
 #navigation{
-    padding-left: 0;
     display: flex;
     justify-content: space-evenly;
+    flex-wrap: wrap;
     list-style-type: none;
+    padding-left: 0;
+    border-radius: 12px;
 }
 
 
 .navigation-options{
-
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 200px;
+    min-height: 60px;
+    background-color: #6E0D25;
+    border-radius: 12px;
 }
+
+
 
 main{
     display: flex;
     flex-direction: column;
+    gap: 20px;
+    width: 80%;
 }
 
 .flex-containers{
-
+    border: 1px solid black;
 }
 
 #go-to-top-button{
     width: 10%;
     align-items: left;
+}
+
+footer{
+    background-color: #DCAB6B;
+    width: 100%;
 }
