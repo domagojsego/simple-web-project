@@ -1,4 +1,48 @@
 .text-sections{
+    width: 100%;
     background-color: #DCAB6B;
     border-radius: 12px;
+}
+
+.read-more-text{
+    display: none;
+}
+
+.read-more-button{
+    margin: 20px;
+}
+
+figure{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    color: white;
+    gap: 5px;
+}
+
+figcaption{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    height: 50px;
+    text-align: center;
+    background-color: #6E0D25;
+}
+
+h2{
+    margin: 20px;
+}
+
+p{
+    margin: 20px 20px 0px 20px;
+}
+
+p:last-of-type{
+    margin: 20px;
+}
+
+i{
+    margin-left: 5px;
 }
