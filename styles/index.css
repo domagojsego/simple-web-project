@@ -1,6 +1,6 @@
 .text-sections{
     width: 100%;
-    background-color: #DCAB6B;
+    background-color: #cdddd6;
     border-radius: 12px;
 }
 
@@ -12,25 +12,90 @@
     margin: 20px;
 }
 
-figure{
+#image-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+/* Base item */
+.image-gallery-items {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Explicit placement */
+.wide {
+    grid-column: span 2;
+}
+
+.r1 {
+    grid-row: 1;
+    grid-column: 1 / span 2;
+}
+
+.r1c3 {
+    grid-row: 1;
+    grid-column: 3;
+}
+
+.r2 {
+    grid-row: 2;
+    grid-column: 1 / span 2;
+}
+
+.r2c3 {
+    grid-row: 2;
+    grid-column: 3;
+}
+
+/* Images fill cells */
+.image-gallery-items img {
+    width: 100%;
+    height: 100%;
+    border-radius: 1em;
+    object-fit: cover;
+    display: block;
+    transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+/* Overlay text */
+.image-gallery-items figcaption {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* Hover effects */
+.image-gallery-items:hover img {
+    filter: brightness(60%) blur(1px);
+    transform: scale(1.05);
+}
+
+.image-gallery-items:hover figcaption {
+    opacity: 1;
+}
+
+
+/*
+figure:not(.image-gallery-item){
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: left;
-    color: white;
     gap: 5px;
 }
-
-figcaption{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 60%;
-    height: 50px;
-    text-align: center;
-    background-color: #6E0D25;
-}
-
+*/
 h2{
     margin: 20px;
 }
@@ -41,8 +106,4 @@ p{
 
 p:last-of-type{
     margin: 20px;
-}
-
-i{
-    margin-left: 5px;
 }
