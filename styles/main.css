@@ -6,9 +6,7 @@ body{
     display: flex;
     align-items: center;
     flex-direction: column;
-    gap: 40px;
     margin: 0;
-    background-color: #FFFFFF;
 }
 
 header{
@@ -67,11 +65,43 @@ i{
 
 
 main{
+    padding: 20px 0px 20px 0px;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    width: 70%;
+    width: 100%;
+    /*background-color: #FFFFFF;
+    background-image: url(../images/backgrounds/mainBackground.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;*/
+}
+
+main::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background-image: url(../images/backgrounds/mainBackground.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  z-index: -2;
+}
+
+main::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgb(255, 255, 255) 0%,          /* fully white at top */
+    rgb(255, 255, 255) 50%,         /* stay white for a bit */
+    rgba(255, 255, 255, 0.6) 100%   /* semi-transparent at bottom */
+  );
+  z-index: -1;
 }
 
 .flex-containers{
@@ -101,6 +131,7 @@ section button{
 #go-to-top-button{
     width: 10%;
     align-self: flex-end;
+    background-color: #159A9C;
 }
 
 footer{
