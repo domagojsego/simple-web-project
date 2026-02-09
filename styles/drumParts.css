@@ -1,0 +1,52 @@
+.drum-parts-header{
+    width: 70%;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19); /*ponovi*/
+}
+
+#parts-table{
+    width: 70%;
+}
+
+
+table, thead, tbody{
+    width: 100%;
+}
+
+table{
+    border: none;
+    overflow: hidden;  
+}
+
+tr{
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr 3fr;
+    background-color: white;
+}
+
+
+thead > tr{
+    height: 100px;
+    margin-bottom: 3px;
+}
+
+td, th{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #bdbfc2;
+    padding: 0px;
+    text-align: center;
+}
+
+img{
+    width: 70%;
+    height: 70%;
+    border-radius: 8px;
+}
+
+p{
+    text-align: center;
+}

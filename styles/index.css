@@ -98,6 +98,10 @@ figure:not(.image-gallery-item){
     gap: 5px;
 }
 */
+p{
+    text-align: center;
+}
+
 p:last-of-type{
     margin: 20px;
 }
