@@ -1,0 +1,63 @@
+.tutorials-header{
+    width: 70%;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19); /*ponovi*/
+}
+
+.tutorials-sections{
+    width: 70%;
+    background-color: #cdddd6;
+    border-radius: 12px;
+    margin:20px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19); /*ponovi*/
+}
+
+
+.card-sections{
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+    margin:20px;
+}
+
+.card-book{
+    max-height: 600px;
+    max-width: 300px;
+    margin-bottom: 20px;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    border-radius: 8px;
+}
+
+.card-video, .card-website{
+    max-height: 600px;
+    max-width: 500px;
+    margin-bottom: 20px;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    border-radius: 8px;
+}
+
+.card-video:hover, .card-book:hover, .card-website:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.card-content{
+    width:100%;
+    height: 350px;
+    border-radius: 8px;
+}
+
+.card-description{
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+p{
+    text-align: center;
+}

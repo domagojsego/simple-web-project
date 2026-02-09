@@ -2,6 +2,7 @@
     width: 70%;
     background-color: #cdddd6;
     border-radius: 12px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19); /*ponovi*/
 }
 
 .read-more-text{
@@ -97,14 +98,6 @@ figure:not(.image-gallery-item){
     gap: 5px;
 }
 */
-h2{
-    margin: 20px;
-}
-
-p{
-    margin: 20px 20px 0px 20px;
-}
-
 p:last-of-type{
     margin: 20px;
 }
