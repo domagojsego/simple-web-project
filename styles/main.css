@@ -121,6 +121,7 @@ button{
     font-size:16px;
     border-radius: 16px;
     cursor: pointer;
+    margin: 20px;
 }
 
 button:hover{
@@ -135,12 +136,14 @@ section button{
 }
 
 #go-to-top-button{
-    width: 10%;
+    height: 2em;
+    width: 6%;
     align-self: flex-end;
     background-color: #159A9C;
 }
 
 footer{
-    background-color: #159A9C;
+    border-top: 1px solid rgb(202, 199, 199);
+    background-color: #cdddd6;
     width: 100%;
 }
