@@ -18,85 +18,94 @@
                 <li class="navigation-options"><a href="index.html">Home page<i class="fa-solid fa-house"></i></a></li>
                 <li class="navigation-options"><a href="pages/tutorials.html">Tutorials<i class="fa-solid fa-book"></i></a></li>
                 <li class="navigation-options"><a href="pages/drumParts.html">Drum parts<i class="fa-solid fa-drum"></i></a></li>
-                <li class="navigation-options"><a href="pages/wishlist.html">Wishlist<i class="fa-regular fa-heart"></i></a></li>
                 <li class="navigation-options"><a href="pages/contact.html">Contact<i class="fa-regular fa-address-book"></i></a></li>
             </ul>
         </nav>
     </header>
     <main class="flex-containers">
         <section class="text-sections">
+            <h2>Greatest drummers in history</h2>
+        </section>
+        <section id="image-gallery">
+            <a class="gallery-link wide r1" href="https://en.wikipedia.org/wiki/Neil_Peart" target="_blank">
+                <figure class="image-gallery-items">
+                    <img src="images/gallery/neilPeart.jpg" alt="Neil Peart">
+                    <figcaption>Neil Peart (Rush)</figcaption>
+                </figure>
+            </a>
+            <a class="gallery-link r1c3" href="https://en.wikipedia.org/wiki/Ringo_Starr" target="_blank">
+                <figure class="image-gallery-items">
+                    <img src="images/gallery/ringoStarr.jpg" alt="Ringo Starr">
+                    <figcaption>Ringo Starr (The Beatles)</figcaption>
+                </figure>
+            </a>
+            <a class="gallery-link r2" href="https://en.wikipedia.org/wiki/Mike_Mangini" target="_blank">
+                <figure class="image-gallery-items">
+                    <img src="images/gallery/mikeMangini.jpg" alt="Mike Mangini">
+                    <figcaption>Mike Mangini (Dream Theater)</figcaption>
+                </figure>
+            </a>
+            <a class="gallery-link r2c3" href="https://en.wikipedia.org/wiki/Jonathan_Moffett" target="_blank">
+                <figure class="image-gallery-items">
+                    <img src="images/gallery/jonathanMoffett.png" alt="Jonathan Moffett">
+                    <figcaption>SugarFoot (Michael Jackson)</figcaption>
+                </figure>
+            </a>
+            <a class="gallery-link" href="https://en.wikipedia.org/wiki/Stewart_Copeland" target="_blank">
+                <figure class="image-gallery-items">
+                    <img src="images/gallery/stewartCopeland.jpg" alt="Stewart Copeland">
+                    <figcaption>Stewart Copeland (The Police)</figcaption>
+                </figure>
+            </a>
+            <a class="gallery-link" href="https://en.wikipedia.org/wiki/Karen_Carpenter" target="_blank">
+                <figure class="image-gallery-items">
+                    <img src="images/gallery/karenCarpenter.jpg" alt="Karen Carpenter">
+                    <figcaption>Karen Carpenter (The Carpenters)</figcaption>
+                </figure>
+            </a>
+            <a class="gallery-link" href="https://en.wikipedia.org/wiki/Buddy_Rich" target="_blank">
+                <figure class="image-gallery-items">
+                    <img src="images/gallery/buddyRich.jpg" alt="Buddy Rich">
+                    <figcaption>Buddy Rich (various artists)</figcaption>
+                </figure>
+            </a>
+        </section>
+        <section class="text-sections">
             <h2>Choosing the right equipment</h2>
             <p>
-                Every drummer has to choose the right equipment depending on the type of music they play. It is possible to find drum sets that include
-                cymbals and some other equipment for the price of around 200-300€, but some higher quality sets can cost up to several thousand euros or even more.
+                A drum set needs <strong>shells (the actual drums), cymbal stands, cymbals, bass drum pedal and a throne</strong> to be fully functional. If you want the full, traditional experience, an acoustic drum kit is the way to go.
+                On the other hand, electronic drums are ideal for quiet practice or if space is tight. Kits from <strong>Roland, Alesis or Yamaha</strong> come with drum pads and a module that produces a range of sounds.
             </p>
-            <p class="read-more-text">
-                For begginers, the 300€ drum set should be good enough for learning. The set would include a snare, bass drum and up to 3 tom drums. Moreover, it would also include 
+            <p class="read-more-text" id="read-more-text-equipment">
+                For begginers, the <strong>cheaper drum sets</strong> should be good enough for learning. The set would have to include a snare, bass drum and up to 3 tom drums. Moreover, it would also have to include 
                 cymbals: the hi-hat, crash cymbal, and the ride cymbal.<br>
-                For more experienced drummers, it is recommended to use more expensive drum sets and cymbal sets to achieve more quality sounds. Those sets would include additional equipment
+                For more experienced drummers, it is recommended to use more <strong>expensive drum sets and cymbal sets</strong> to achieve higher quality sounds. Those sets would include additional equipment
                 which would further amplify the drummers performance during songs.
             </p>
-            <button class="read-more-button">Read more<i class="fa-solid fa-angle-down"></i></button>
+            <button id="read-more-button-equipment" onclick="readMoreAboutEquipment()">Read more<i class="fa-solid fa-angle-down"></i></button>
         </section>
         <section class="text-sections">
             <h2>Playing the drums</h2>
             <p>
-                Playing the drums is much different than playing other instruments since it requires the player to use their whole body. It also requires great body coordination,
-                a good feel for rhythm and a lot of hours spent on practice.
+                Drums are the driving force in many styles of music. In a sense, playing the drums means you often have a lot of control over the feel of a song.
+                It is much different than playing other instruments since it requires the player to use their whole body. It also requires great <strong>body coordination</strong>,
+                a <strong>good feel for rhythm</strong> and a lot of hours spent on practice.
             </p>
-            <p class="read-more-text">
-                To be a good quality drum player, you would have to spend at least several hundred hours upon practicing various skills, playing techniques and speed exercises.
+            <p class="read-more-text" id="read-more-text-playing">
+                To be a good quality drum player, you would have to spend at least <strong>several hundred hours practicing</strong> various skills, playing techniques and speed exercises.
                 Other than that, every drum player should be comfortable with basic and intermediate music theory concepts and at least be familiar with some advanced drum topics.
                 It is very much recommended to take lessons from professional drumming teachers or players to further advance your skills. 
             </p>
-            <button class="read-more-button">Read more<i class="fa-solid fa-angle-down"></i></button>
+            <button id="read-more-button-playing" onclick="readMoreAboutPlaying()">Read more<i class="fa-solid fa-angle-down"></i></button>
         </section>
-        <section class="text-sections">
-            <h2>Greatest drummers in history</h2>
-            <p>
-                Some drummers are just miles ahead of others. They are the ones that get remembered as the best to ever do it, be that because of their fame or their drum playing ability.<br>
-                Below are some of the greatest drummers in history, click on some of the images to find out why these drummers are so loved and appreciated.
-            </p>
-        </section>
-        <section id="image-gallery">
-            <figure class="image-gallery-items wide r1">
-                <img src="images/gallery/neilPeart.jpg" alt="Neil Peart">
-                <figcaption>Neil Peart (Rush)</figcaption>
-            </figure>
-            <figure class="image-gallery-items r1c3">
-                <img src="images/gallery/ringoStarr.jpg" alt="Ringo Starr">
-                <figcaption>Ringo Starr (The Beatles)</figcaption>
-            </figure>
-            <figure class="image-gallery-items wide r2">
-                <img src="images/gallery/mikeMangini.jpg" alt="Mike Mangini">
-                <figcaption>Mike Mangini (Dream Theater)</figcaption>
-            </figure>
-
-            <figure class="image-gallery-items r2c3">
-                <img src="images/gallery/jonathanMoffett.png" alt="Jonathan Moffett">
-                <figcaption>SugarFoot (Michael Jackson)</figcaption>
-            </figure>
-            <figure class="image-gallery-items">
-                <img src="images/gallery/stewartCopeland.jpg" alt="Stewart Copeland">
-                <figcaption>Stewart Copeland (The Police)</figcaption>
-            </figure>
-
-            <figure class="image-gallery-items">
-                <img src="images/gallery/karenCarpenter.jpg" alt="Karen Carpenter">
-                <figcaption>Karen Carpenter (The Carpenters)</figcaption>
-            </figure>
-            <figure class="image-gallery-items">
-                <img src="images/gallery/buddyRich.jpg" alt="Buddy Rich">
-                <figcaption>Buddy Rich (various artists)</figcaption>
-            </figure>
-        </section>
-        <button id="go-to-top-button">Go to top</button>
+        <button id="go-to-top-button" onclick="goToTop()">Go to top</button>
+        <script src="scripts/script.js"></script>
     </main>
     <footer class="flex-containers">
         <ul>
-            <li class="footer-information">Domagoj Šego</li>
+            <li class="footer-information">International Drum Organization</li>
             <li class="footer-information">2026.</li>
-            <li class="footer-information">domagoj.sego1@gmail.com</li>
+            <li class="footer-information">idoworld@yahoo.com</li>
         </ul>
     </footer>
 </body>

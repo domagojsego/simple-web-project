@@ -18,7 +18,6 @@
                 <li class="navigation-options"><a href="../index.html">Home page<i class="fa-solid fa-house"></i></a></li>
                 <li class="navigation-options"><a href="tutorials.html">Tutorials<i class="fa-solid fa-book"></i></a></li>
                 <li class="navigation-options"><a href="drumParts.html">Drum parts<i class="fa-solid fa-drum"></i></a></li>
-                <li class="navigation-options"><a href="wishlist.html">Wishlist<i class="fa-regular fa-heart"></i></a></li>
                 <li class="navigation-options"><a href="contact.html">Contact<i class="fa-regular fa-address-book"></i></a></li>
             </ul>
         </nav>
@@ -26,28 +25,33 @@
     <main>
         <section class="form-section">
             <h2>How can we help you?</h2>
-            <p>In case you have any questions or messages you would like to send, feel free to enter them below.<br>
-                We will give you a response as soon as we can.
+            <p>In case you have any questions or messages you would like to send us, feel free to enter them below.<br>
+                We will give you a response as soon as we can!
             </p>
-            <form>
+            <form onsubmit="return validateForm()" id="contact-form">
                 
-                <input type="text" placeholder="Your full name">
+                <input type="text" placeholder="Your full name" id="form-name">
+                <p class="form-error-messages" id="form-error-name">Please enter your full name!</p>
                 
-                <input type="text" placeholder="Your email address">
+                <input type="text" placeholder="Your email address" id="form-email">
+                <p class="form-error-messages" id="form-error-email">Invalid email address!</p>
                 
                 <input type="text" placeholder="Title of your message">
                 
-                <textarea placeholder="Message"></textarea>
+                <textarea placeholder="Message" id="form-message"></textarea>
+                <p class="form-error-messages" id="form-error-message">Please enter your message!</p>
+                <button id="submit-button">Submit</button>
+                <p id="form-success-message">Thank you for sending us a message!</p>
             </form>
-            <button>Submit</button>
         </section>
-        <button id="go-to-top-button">Go to top</button>
+        <button id="go-to-top-button" onclick="goToTop()">Go to top</button>
+        <script src="../scripts/script.js"></script>
     </main>
     <footer>
         <ul>
-            <li class="footer-information">Domagoj Šego</li>
+            <li class="footer-information">International Drum Organization</li>
             <li class="footer-information">2026.</li>
-            <li class="footer-information">domagoj.sego1@gmail.com</li>
+            <li class="footer-information">idoworld@yahoo.com</li>
         </ul>
     </footer>
 </body>

@@ -1,5 +1,6 @@
 .text-sections{
     width: 70%;
+    margin-top: 1em;
     background-color: #cdddd6;
     border-radius: 12px;
     box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19); /*ponovi*/
@@ -21,8 +22,19 @@
     gap: 1rem;
 }
 
+#image-gallery > a{
+    height: 100%;
+    display: block;
+}
+.gallery-link.wide {
+    grid-column: span 2;
+}
+
 /* Base item */
 .image-gallery-items {
+    width: 100%;
+    height: 100%;   /* ← THIS is the critical line */
+    margin: 0;
     position: relative;
     overflow: hidden;
     cursor: pointer;
@@ -99,7 +111,7 @@ figure:not(.image-gallery-item){
 }
 */
 p{
-    text-align: center;
+    text-align:left;
 }
 
 p:last-of-type{
