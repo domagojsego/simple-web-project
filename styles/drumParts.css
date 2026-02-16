@@ -1,7 +1,8 @@
 .drum-parts-header{
     width: 70%;
     border-radius: 8px;
-    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19); /*ponovi*/
+    background-color: white;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19);
 }
 
 #parts-table{
@@ -49,4 +50,10 @@ img{
 
 p{
     text-align: center;
+}
+
+@media (max-width: 600px){
+    tr{
+        grid-template-columns: 2fr 2fr 4fr;
+    }
 }

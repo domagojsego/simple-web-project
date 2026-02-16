@@ -3,15 +3,11 @@
     margin-top: 1em;
     background-color: #cdddd6;
     border-radius: 12px;
-    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19); /*ponovi*/
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19);
 }
 
 .read-more-text{
     display: none;
-}
-
-.read-more-button{
-    margin: 20px;
 }
 
 #image-gallery {
@@ -19,48 +15,48 @@
     width: 70%;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(3, 1fr);
-    gap: 1rem;
+    gap: 1em;
 }
 
 #image-gallery > a{
     height: 100%;
     display: block;
 }
+
 .gallery-link.wide {
     grid-column: span 2;
 }
 
-/* Base item */
+
 .image-gallery-items {
     width: 100%;
-    height: 100%;   /* ← THIS is the critical line */
+    height: 100%;
     margin: 0;
     position: relative;
     overflow: hidden;
     cursor: pointer;
 }
 
-/* Explicit placement */
 .wide {
     grid-column: span 2;
 }
 
-.r1 {
+.image1 {
     grid-row: 1;
     grid-column: 1 / span 2;
 }
 
-.r1c3 {
+.image2 {
     grid-row: 1;
     grid-column: 3;
 }
 
-.r2 {
+.image3 {
     grid-row: 2;
     grid-column: 1 / span 2;
 }
 
-.r2c3 {
+.image4 {
     grid-row: 2;
     grid-column: 3;
 }
