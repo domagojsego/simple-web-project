@@ -48,9 +48,12 @@ function validateForm() {
     }
 
     var emailErrorText = document.getElementById("form-error-email");
-    var emailRegex = /^[^@]+@[^@]+\.[^@]+$/;
 
-    if (!emailRegex.test(email)) {
+    var atIndex = email.indexOf("@");
+    var dotIndex = email.lastIndexOf(".");
+
+    if (atIndex <= 0 || dotIndex <= atIndex + 1 || dotIndex === email.length - 1
+    ) {
         emailErrorText.style.display = "block";
         hasError = true;
     } else {
