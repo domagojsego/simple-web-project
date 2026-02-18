@@ -61,7 +61,6 @@
     grid-column: 3;
 }
 
-/* Images fill cells */
 .image-gallery-items img {
     width: 100%;
     height: 100%;
@@ -71,7 +70,6 @@
     transition: filter 0.4s ease, transform 0.4s ease;
 }
 
-/* Overlay text */
 .image-gallery-items figcaption {
     position: absolute;
     inset: 0;
@@ -86,7 +84,6 @@
     transition: opacity 0.4s ease;
 }
 
-/* Hover effects */
 .image-gallery-items:hover img {
     filter: brightness(60%) blur(1px);
     transform: scale(1.05);
@@ -96,16 +93,6 @@
     opacity: 1;
 }
 
-
-/*
-figure:not(.image-gallery-item){
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: left;
-    gap: 5px;
-}
-*/
 p{
     text-align:left;
 }

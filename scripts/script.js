@@ -1,8 +1,6 @@
-let goToTopButton = document.getElementById("go-to-top-button")
-
 function goToTop(){
-    document.body.scrollTop = 0; // za Safari
-    document.documentElement.scrollTop = 0; // za Chrome, Firefox, IE i Operu
+    document.body.scrollTop = 0;
+    document.documentElement.scrollTop = 0;
 }
 
 function readMoreAboutEquipment(){
